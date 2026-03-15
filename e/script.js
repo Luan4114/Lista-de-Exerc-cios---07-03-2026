@@ -1,3 +1,4 @@
+// exercício E
 let valor = 1000;
 let taxa = 5;
 let tempo = 2;

@@ -1,3 +1,4 @@
+// exercício F
 let A = parseFloat(prompt("Insira um valor para a variável A: "));
 let B = parseFloat(prompt("Insira um valor para a variável B: "));
 

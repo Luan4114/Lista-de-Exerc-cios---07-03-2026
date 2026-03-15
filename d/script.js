@@ -1,3 +1,4 @@
+// exercício D
 let tempo = parseFloat(prompt("Insira o tempo gasto: "));
 let velocidade = parseFloat(prompt("Insira a veloicidade média: "));
 

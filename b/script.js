@@ -1,3 +1,4 @@
+// exercício B
 let F = parseFloat(prompt("Insira a temperatura em graus Fahrenheit: "));
 
 let C = (F - 32) * (5 / 9);

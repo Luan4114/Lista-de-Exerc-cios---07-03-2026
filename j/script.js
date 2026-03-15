@@ -1,3 +1,4 @@
+// exercício J
 let cotacao = parseFloat(prompt("Digite a cotação do dólar: "));
 let dolares = parseFloat(prompt("Digite a quantidade de dólares: "));
 
